@@ -24,6 +24,8 @@ Thank you for kindly taking the time to visit my website!
 
 ## News
 
+🎉 **December 2026:** Presented an outreach talk as part of the [MOST fellowship](https://momath.org/most/) at the National Museum of Mathematics in New York City. 
+
 🎉 **October 2026:** Incredibly grateful to be selected as a [Rising Star in Data Science!](https://datascience.uchicago.edu/research/postdoctoral-programs/rising-stars/#description)
 
 🎉 **July 2026:** Delivered my [outgoing fellow talk](https://www.youtube.com/watch?v=QrB4UouFHLM) at my final [DOE CSGF Program Review](https://www.krellinst.org/csgf/conf). Incredibly grateful for the program staff for such an amazing fellowship experience.
@@ -36,16 +38,22 @@ Thank you for kindly taking the time to visit my website!
 
 ## Upcoming Travel
 
+🛩️ **[SIAM Computational Science and Engineering 2027 Conference](https://iciam2027.org/)**
+The Hague, The Netherlands, July 2027
+
+🛩️ **[ICIAM 2027]([https://www.imsi.institute/activities/statistical-foundations-of-generative-modeling/](https://www.siam.org/conferences-events/siam-conferences/cse27/))**
+Pittsburgh, PA, February 2027
+
+## Recent Travel
+
 🛩️ **[IMSI Workshop on Statistical Foundations of Generative Modeling](https://www.imsi.institute/activities/statistical-foundations-of-generative-modeling/)**
 Chicago, IL, October 2026
 
-🛩️ **[Rising Stars in Data Science 2026 Workshop]([https://www.siam.org/conferences-events/siam-conferences/mds26/](https://datascience.uchicago.edu/research/postdoctoral-programs/rising-stars/#description))**
+🛩️ **[Rising Stars in Data Science 2026 Workshop](https://datascience.uchicago.edu/research/postdoctoral-programs/rising-stars/#description)**
 Chicago, IL, November 2026
 
 🛩️ **[SIAM Mathematics of Data Science 2026 Conference](https://www.siam.org/conferences-events/siam-conferences/mds26/)**
 Salt Lake City, Utah, November 2026
-
-## Recent Travel
 
 🛩️ **[ICML 2026](https://icml.cc/)**
 Seoul, South Korea, July 2026
